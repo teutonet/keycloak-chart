@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.5.0](https://github.com/teutonet/keycloak-chart/compare/v1.4.0...v1.5.0) (2026-12-01)
+
+
+### Features
+
+* **deps:** update all non-major dependencies ([#55](https://github.com/teutonet/keycloak-chart/issues/55)) ([49350bf](https://github.com/teutonet/keycloak-chart/commit/49350bf559465ac0bfee06d7f2ae2c2bc8cc6b17))
+* **deps:** update all non-major dependencies ([#59](https://github.com/teutonet/keycloak-chart/issues/59)) ([646d569](https://github.com/teutonet/keycloak-chart/commit/646d5695493b649bed082b12506fdfc06ae30ae7))
+* **deps:** update docker.io/keycloak/keycloak docker tag to v26.8.1 ([#57](https://github.com/teutonet/keycloak-chart/issues/57)) ([6e21951](https://github.com/teutonet/keycloak-chart/commit/6e21951b6b294dbcfbfe0c85aad11281054d7c66))
+* **deps:** update postgres docker tag to v0.22.1 ([#61](https://github.com/teutonet/keycloak-chart/issues/61)) ([a042105](https://github.com/teutonet/keycloak-chart/commit/a0421051420ffabcc28753ef2424c276b8194f4f))
+* **deps:** update quay.io/adorsys/keycloak-config-cli docker tag to v6.6.0 ([#62](https://github.com/teutonet/keycloak-chart/issues/62)) ([3fce756](https://github.com/teutonet/keycloak-chart/commit/3fce756ebc854dc3b60b31119fb27d5806493254))
+
+
+### Bug Fixes
+
+* use httpRoute.path in httpRoute ([#63](https://github.com/teutonet/keycloak-chart/issues/63)) ([a5435d6](https://github.com/teutonet/keycloak-chart/commit/a5435d654f123a19d93f8bd6e342719e687c832b))
+
 ## [1.4.0](https://github.com/teutonet/keycloak-chart/compare/v1.3.0...v1.4.0) (2026-10-08)
 
 
