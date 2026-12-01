@@ -42,7 +42,7 @@ spec:
     {{- else }}
     - path:
         type: PathPrefix
-        value: /
+        value: {{ .Values.httpRoute.path | quote }}
     {{- end }}
     backendRefs:
     {{- if .backendRefs }}
@@ -60,7 +60,7 @@ spec:
   - matches:
     - path:
         type: PathPrefix
-        value: /
+        value: {{ .Values.httpRoute.path | quote }}
     backendRefs:
     - name: {{ $serviceName }}
       port: {{ $servicePort }}
