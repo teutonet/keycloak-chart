@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.0](https://github.com/teutonet/keycloak-chart/compare/v1.5.0...v1.6.0) (2026-12-22)
+
+
+### Features
+
+* **deps:** update all non-major dependencies ([#64](https://github.com/teutonet/keycloak-chart/issues/64)) ([ed98b2b](https://github.com/teutonet/keycloak-chart/commit/ed98b2b4bcafa0b9c5df440eeb716297bf189ef1))
+
 ## [1.5.0](https://github.com/teutonet/keycloak-chart/compare/v1.4.0...v1.5.0) (2026-12-01)
 
 
